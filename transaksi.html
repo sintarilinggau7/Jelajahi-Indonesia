@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pemesanan | Jelajahi Indonesia</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html">Jelajahi Indonesia</a>
+    <nav><a href="index.html">Beranda</a><a href="budaya.html">Budaya</a><a href="wisata.html">Wisata</a><a href="hotel.html">Hotel</a><a href="transaksi.html" class="aktif">Pemesanan</a></nav>
+  </header>
+  <main>
+    <h1>Pemesanan</h1>
+
+<form id="form">
+  <label>Nama lengkap <input id="nama" required></label>
+  <label>Email <input type="email" id="email" required></label>
+  <label>Hotel <select id="hotel"><option value="3000000">Hotel Indonesia Kempinski</option><option value="1200000">The Phoenix Hotel Yogyakarta</option><option value="2800000">Padma Resort Legian</option><option value="3500000">Ayana Komodo Waecicu Beach</option></select></label>
+  <label>Check-in <input type="date" id="masuk" required></label>
+  <label>Check-out <input type="date" id="keluar" required></label>
+  <label>Jumlah kamar <input type="number" id="kamar" min="1" max="10" value="1" required></label>
+  <label>Paket tur (per orang) <select id="tur"><option value="0">Tanpa tur</option><option value="500000">Borobudur - Rp 500.000</option><option value="750000">Bromo - Rp 750.000</option><option value="1500000">Komodo - Rp 1.500.000</option></select></label>
+  <label>Jumlah wisatawan <input type="number" id="orang" min="1" max="20" value="1" required></label>
+  <label>Metode pembayaran <select id="bayar"><option>Transfer Bank</option><option>Kartu Kredit</option><option>E-Wallet</option></select></label>
+  <p class="harga">Total: <span id="total">Rp 0</span></p>
+  <button class="tombol">Lanjut ke Pembayaran</button>
+</form>
+<div id="layar" class="layar" hidden>
+  <div class="kartu">
+    <h3>Pembayaran (Simulasi)</h3>
+    <div id="detail">
+      <p class="harga">Tagihan: <span id="tagihan"></span></p>
+      <p id="instruksi"></p>
+      <button type="button" class="tombol" id="konfirmasi">Bayar Sekarang</button>
+      <button type="button" class="tombol batal" id="batal">Batal</button>
+    </div>
+    <div id="proses" hidden><div class="putar"></div><p>Memproses pembayaran...</p></div>
+  </div>
+</div>
+<div id="struk" class="kartu" hidden></div>
+  </main>
+  <footer>&copy; 2026 Indonesian Tourism | Tugas Pemrograman Web 1</footer>
+<script src="script.js"></script>
+  <script src="foto.js"></script>
+</body>
+</html>
